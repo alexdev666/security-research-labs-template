@@ -1,3 +1,3 @@
 # Architecture Diagrams
 
-Place diagrams, flowcharts and screenshots here. (Soon)
+Diagrams, flowcharts, and screenshots will be added here very soon.
